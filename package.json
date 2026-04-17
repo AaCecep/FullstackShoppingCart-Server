@@ -1,0 +1,24 @@
+{
+  "name": "vuestore-server",
+  "version": "1.0.0",
+  "description": "vuestore server",
+  "keywords": [
+    "node.js",
+    "express.js",
+    "mongodb",
+    "rest",
+    "api"
+  ],
+  "license": "ISC",
+  "author": "gulam",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1"
+  }
+}
